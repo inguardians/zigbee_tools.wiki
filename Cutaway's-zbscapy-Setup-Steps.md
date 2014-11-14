@@ -31,7 +31,7 @@
     logging.getLogger("scapy.runtime").setLevel(logging.ERROR)
 
 
-* Install KillerBee
+* Run KillerBee installation script
     
     sudo python setup.py install
 
