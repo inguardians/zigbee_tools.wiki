@@ -69,7 +69,7 @@
 * Find ZigBee network (attribution: Hacking Exposed Wireless)
 
     `brpkt = Dot15d4()/Dot15d4Cmd(cmd_id='BeaconReq',dest_addr=0xffff)`<br>
-    `kb_send = KillerBee(device=kbutils.devlist()[0][0])`
+    `kb_send = KillerBee(device=kbutils.devlist()[0][0])`<br>
     `for e in range(11,27):`<br>
     `>>>print "Channel:",e`<br>
     `>>>kb_send.set_channel(e)`<br>
