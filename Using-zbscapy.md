@@ -67,11 +67,12 @@
     `>>>>>>>>kbsendp(e,iface=kb_send,inter=1,count=1)`
 
 * Find ZigBee network
-
-    `brpkt = Dot15d4()/Dot15d4Cmd(cmd_id='BeaconReq',dest_addr=0xffff)`<br>
-    `kb_send = KillerBee(device=kbutils.devlist()[0][0])`<br>
-    `for e in range(11,27):`<br>
-    `>>>print "Channel:",e`<br>
-    `>>>kb_send.set_channel(e)`<br>
-    `>>>dp = kbsrp1(brpkt,iface=kb_send,timeout=1)`<br>
-    `>>>if dp: print dp.show()`
+```
+brpkt = Dot15d4()/Dot15d4Cmd(cmd_id='BeaconReq',dest_addr=0xffff)
+kb_send = KillerBee(device=kbutils.devlist()[0][0])
+for e in range(11,27):
+    print "Channel:",e
+    kb_send.set_channel(e)
+    dp = kbsrp1(brpkt,iface=kb_send,timeout=1)
+    if dp: print dp.show()
+```
