@@ -60,4 +60,10 @@
 
     NOTE: Sending using zbscapy can be a challenge. Currently it is my experience that only one packet can be sent at a time and then the dongle must be completely reset. Resetting means unplugging, pausing, and the re-inserting the dongle into the USB port.
 
-    
+* Send multiple packets but only pick those packets with a Network Layer.
+
+    `kb_send = KillerBee(device=kbutils.devlist()[0][0])`
+    `kb_send.set_channel(25)`<br>
+    `for e in data:`<br>
+    `    if e.haslayer(ZigbeeNWK):`
+    `        kbsendp(e,iface=kb_send,inter=1,count=1)`
