@@ -4,7 +4,7 @@
 ```
 sudo zbscapy
 ```
-    * NOTE: sudo is necessary to access the KillerBee dongle unless you have updated your Device Rules.`
+    * NOTE: sudo is necessary to access the KillerBee dongle unless you have updated your Device Rules.
 
 * Import file
 
