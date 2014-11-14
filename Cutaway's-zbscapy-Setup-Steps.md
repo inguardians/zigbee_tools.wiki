@@ -51,10 +51,6 @@
 
     for e in data: print e
 
-* Show all packets - these are the raw bytes
-
-    for e in data: print e.encode('hex')
-
 * Show all packets with summary
 
     for e in data: print e.summary()
