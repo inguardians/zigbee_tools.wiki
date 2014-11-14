@@ -4,7 +4,7 @@
 
     hg clone https://bitbucket.org/secdev/scapy-com
 
-* Update for interactive python
+* To leverage ipython functionality update scapy-com for interactive python.
 
     cd scapy-com<br>
     vim scapy/config.py
