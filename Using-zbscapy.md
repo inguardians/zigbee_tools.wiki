@@ -58,7 +58,7 @@
 
     `kbsendp(data[0],iface=kbutils.devlist()[0][0],channel=24)`<br><br>
 
-* Send multiple packets but only pick those packets with a Network Layer.
+* Resend captured packets but only pick those packets with a Network Layer.
 
     `kb_send = KillerBee(device=kbutils.devlist()[0][0])`<br>
     `kb_send.set_channel(25)`<br>
