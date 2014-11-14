@@ -6,7 +6,7 @@
 
 * Update for interactive python
 
-    cd scapy-com
+    cd scapy-com<br>
     vim scapy/config.py
 
 * Change: interactive_shell = "ipython"
@@ -22,7 +22,7 @@
 
 * Edit the zbscapy file
 
-    cd killerbee/trunk/killerbee/tools
+    cd killerbee/trunk/killerbee/tools<br>
     vim zbscapy 
 
 * Remove IPv6 warning by adding the following line after the "import logger" line
@@ -39,25 +39,22 @@
 * Change into working directory and run zbscapy
 * Import file
 
-    inf = 'file.pcap'
+    inf = 'file.pcap'<br>
     data = kbrdpcap(inf)
 
 * Show one packet
 
-    data[0]
+    data[0]<br>
     data[0].summary()
 
 * Show all packets - this should be raw bytes
 
-    for e in data:
-        print e
+    for e in data: print e
 
 * Show all packets with summary
 
-    for e in data:
-        print e.summary()
+    for e in data: print e.summary()
 
 * Show all packets with parsed fields
 
-    for e in data:
-        print repr(e)
+    for e in data: print repr(e)
