@@ -62,8 +62,8 @@
 
 * Send multiple packets but only pick those packets with a Network Layer.
 
-    `kb_send = KillerBee(device=kbutils.devlist()[0][0])`
-    `kb_send.set_channel(25)`<br>
-    `for e in data:`<br>
-    `    if e.haslayer(ZigbeeNWK):`
-    `        kbsendp(e,iface=kb_send,inter=1,count=1)`
+`kb_send = KillerBee(device=kbutils.devlist()[0][0])
+kb_send.set_channel(25)
+for e in data:
+    if e.haslayer(ZigbeeNWK):
+        kbsendp(e,iface=kb_send,inter=1,count=1)`
