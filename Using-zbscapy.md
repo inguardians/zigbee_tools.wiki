@@ -47,7 +47,8 @@ for e in data: print repr(e) + '\n'
 * Show all packets with parsed fields
 
 ```
-for e in range(len(data)): print "Packet",str(e) + ":\n" + repr(data[e]),'\n'
+for e in range(len(data)): 
+    print "Packet",str(e) + ":\n" + repr(data[e]),'\n'
 ```
 
 ## Capture Live Data
