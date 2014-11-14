@@ -65,4 +65,4 @@
 
 * Show all packets with parsed fields
 
-    for e in range(len(data)): print str(e) + ":",data[e],'\n'
+    for e in range(len(data)): print "Packet",str(e) + ":\n" + repr(data[e]),'\n'
