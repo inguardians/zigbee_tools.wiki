@@ -47,9 +47,13 @@
     data[0]<br>
     data[0].summary()
 
-* Show all packets - this should be raw bytes
+* Show all packets - these are the raw bytes
 
     for e in data: print e
+
+* Show all packets - these are the raw bytes
+
+    for e in data: print e.encode('hex')
 
 * Show all packets with summary
 
