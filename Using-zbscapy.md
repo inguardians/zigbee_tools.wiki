@@ -40,12 +40,24 @@
     `zbdev`<br>
     `NOTE: To identify the device you will need to note one of the colon delimited numbers under the "Dev" header. Example: 1:3`
 
-*Identify KillerBee Dongle using kbutils
+* Identify KillerBee Dongle using kbutils
 
     `kbutils.devlist()`<br>
     `kbutils.devlist()[0][0]`<br>
     `NOTE: The second command actually returns a reference to the first dongle in the list of lists which can be passed into functions.`
 
-* Sniff some packets
+* Sniff ZigBee packets:
+
+    `data = kbsniff(iface=devlist()[0][0],count=5,channel=25)`
+
+* Get summary of collected packets:
+
+    `data.display()`
+
+* Send one of those packets:
+
+    `kbsendp(data[0],iface=kbutils.devlist()[0][0],channel=24)`<br><br>
+
+    NOTE: Sending using zbscapy can be a challenge. Currently it is my experience that only one packet can be sent at a time and then the dongle must be completely reset. Resetting means unplugging, pausing, and the re-inserting the dongle into the USB port.
 
     
