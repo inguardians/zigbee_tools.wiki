@@ -1,50 +1,50 @@
 ##Displaying Packets
 * Change into working directory and run: 
 
-    sudo zbscapy<br>
-    NOTE: sudo is necessary to access the KillerBee dongle unless you have updated your Device Rules.
+    `sudo zbscapy`<br>
+    `NOTE: sudo is necessary to access the KillerBee dongle unless you have updated your Device Rules.`
 
 * Import file
 
-    inf = 'file.pcap'<br>
-    data = kbrdpcap(inf)
+    `inf = 'file.pcap'`<br>
+    `data = kbrdpcap(inf)`
 
 * Show one packet
 
-    data[0]<br>
-    data[0].summary()
+    `data[0]`<br>
+    `data[0].summary()`
 
 * Show all packets - these are the raw bytes
 
-    for e in data: print e
+    `for e in data: print e`
 
 * Show all packets - this will error because it is not a string, thus we need other ways to print it out
 
-    for e in data: print e.encode('hex')
+    `for e in data: print e.encode('hex')`
 
 * Show all packets with summary
 
-    for e in data: print e.summary()
+    `for e in data: print e.summary()`
 
 * Show all packets with parsed fields
 
-    for e in data: print repr(e) + '\n'
+    `for e in data: print repr(e) + '\n'`
 
 * Show all packets with parsed fields
 
-    for e in range(len(data)): print "Packet",str(e) + ":\n" + repr(data[e]),'\n'
+    `for e in range(len(data)): print "Packet",str(e) + ":\n" + repr(data[e]),'\n'`
 
 ## Capture Live Data
 * Identify KillerBee Dongle using KillerBee functions: 
 
-    zbdev<br>
-    NOTE: To identify the device you will need to note one of the colon delimited numbers under the "Dev" header. Example: 1:3
+    `zbdev`<br>
+    `NOTE: To identify the device you will need to note one of the colon delimited numbers under the "Dev" header. Example: 1:3`
 
 *Identify KillerBee Dongle using kbutils
 
-    kbutils.devlist()<br>
-    kbutils.devlist()[0][0]<br>
-    NOTE: The second command actually returns a reference to the first dongle in the list of lists which can be passed into functions.
+    `kbutils.devlist()`<br>
+    `kbutils.devlist()[0][0]`<br>
+    `NOTE: The second command actually returns a reference to the first dongle in the list of lists which can be passed into functions.`
 
 * Sniff some packets
 
