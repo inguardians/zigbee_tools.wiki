@@ -51,10 +51,18 @@
 
     for e in data: print e
 
+* Show all packets - this will error because it is not a string, thus we need other ways to print it out
+
+    for e in data: print e.encode('hex')
+
 * Show all packets with summary
 
     for e in data: print e.summary()
 
 * Show all packets with parsed fields
 
-    for e in data: print repr(e)
+    for e in data: print repr(e) + '\n'
+
+* Show all packets with parsed fields
+
+    for e in range(len(data)): print str(e) + ":",data[e],'\n'
