@@ -7,9 +7,10 @@
 * To leverage ipython functionality update scapy-com for interactive python.
 
     cd scapy-com<br>
-    vim scapy/config.py
+    vim scapy/config.py<br>
+    Change: interactive_shell = "ipython"
 
-* Change: interactive_shell = "ipython"
+* Run installation script
 
     sudo python setup.py install
 
