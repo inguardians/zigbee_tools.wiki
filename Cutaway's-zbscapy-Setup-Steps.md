@@ -34,35 +34,3 @@
     
     sudo python setup.py install
 
-##Using zbscapy
-* Start zbscapy
-* Change into working directory and run zbscapy
-* Import file
-
-    inf = 'file.pcap'<br>
-    data = kbrdpcap(inf)
-
-* Show one packet
-
-    data[0]<br>
-    data[0].summary()
-
-* Show all packets - these are the raw bytes
-
-    for e in data: print e
-
-* Show all packets - this will error because it is not a string, thus we need other ways to print it out
-
-    for e in data: print e.encode('hex')
-
-* Show all packets with summary
-
-    for e in data: print e.summary()
-
-* Show all packets with parsed fields
-
-    for e in data: print repr(e) + '\n'
-
-* Show all packets with parsed fields
-
-    for e in range(len(data)): print "Packet",str(e) + ":\n" + repr(data[e]),'\n'
