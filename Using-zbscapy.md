@@ -67,6 +67,17 @@ kbutils.devlist()[0][0]
 ```
     * NOTE: The second command actually returns a reference to the first dongle in the list of lists which can be passed into functions.
 
+* Find ZigBee network
+```
+brpkt = Dot15d4()/Dot15d4Cmd(cmd_id='BeaconReq',dest_addr=0xffff)
+kb_send = KillerBee(device=kbutils.devlist()[0][0])
+for e in range(11,27):
+    print "Channel:",e
+    kb_send.set_channel(e)
+    dp = kbsrp1(brpkt,iface=kb_send,timeout=1)
+    if dp: print dp.show()
+```
+
 * Sniff ZigBee packets:
 
 ```
@@ -94,13 +105,9 @@ for e in data:
         kbsendp(e,iface=kb_send,inter=1,count=1)
 ```
 
-* Find ZigBee network
+* Search data for Network key and modify for using in Wireshark and other tool input by selecting the 'key' key field from the returned dictionary values.
+
 ```
-brpkt = Dot15d4()/Dot15d4Cmd(cmd_id='BeaconReq',dest_addr=0xffff)
-kb_send = KillerBee(device=kbutils.devlist()[0][0])
-for e in range(11,27):
-    print "Channel:",e
-    kb_send.set_channel(e)
-    dp = kbsrp1(brpkt,iface=kb_send,timeout=1)
-    if dp: print dp.show()
+kbgetnetworkkey(data)
+''.join(kbgetnetworkkey(data)['key'].split(':'))
 ```
