@@ -22,10 +22,10 @@ sudo python setup.py install
     * NOTE: You WILL always receive error messages about Scapy's "ls" command. It seems that Scapy uses an "ls" alias but iPython also sets up an "ls" alias. Therefore they clash and iPython's "ls" cannot be used.
 
 ### Setup [KillerBee](https://code.google.com/p/killerbee/)
-* Checkout and install all [KillerBee](https://code.google.com/p/killerbee/)
+* Clone and install all [KillerBee](https://code.google.com/p/killerbee/)
 
 ```
-git checkout https://github.com/riverloopsec/killerbee.git killerbee
+git clone https://github.com/riverloopsec/killerbee.git killerbee
 ```
 
 * Edit the zbscapy file
