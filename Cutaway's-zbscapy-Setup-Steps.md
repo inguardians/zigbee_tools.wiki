@@ -25,7 +25,7 @@ sudo python setup.py install
 * Checkout and install all [KillerBee](https://code.google.com/p/killerbee/)
 
 ```
-git checkout https://github.com/riverloopsec/killerbee killerbee
+git checkout https://github.com/riverloopsec/killerbee.git killerbee
 ```
 
 * Edit the zbscapy file
